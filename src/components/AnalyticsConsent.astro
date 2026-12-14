@@ -1,20 +1,40 @@
 ---
-import { GA_MEASUREMENT_ID } from '../lib/analytics';
+import { GA_MEASUREMENT_ID, CONSENT_STORAGE_KEY } from '../lib/analytics';
 ---
 
-<!-- Google Consent Mode v2: deny analytics until the user opts in -->
-<script is:inline define:vars={{ measurementId: GA_MEASUREMENT_ID }}>
+<!--
+  Google Consent Mode v2 (advanced): gtag.js loads on every visit.
+  Analytics storage stays denied until the visitor accepts, so without consent
+  Google receives only cookieless pings. A stored choice is applied here,
+  before the config call, so returning visitors are measured with it from the start.
+-->
+<script
+  is:inline
+  define:vars={{ measurementId: GA_MEASUREMENT_ID, consentKey: CONSENT_STORAGE_KEY }}
+>
   window.dataLayer = window.dataLayer || [];
   function gtag() {
     dataLayer.push(arguments);
   }
   window.gtag = gtag;
 
+  let accepted = false;
+  try {
+    accepted = localStorage.getItem(consentKey) === 'accepted';
+  } catch (e) {}
+
   gtag('consent', 'default', {
-    analytics_storage: 'denied',
+    analytics_storage: accepted ? 'granted' : 'denied',
     ad_storage: 'denied',
     ad_user_data: 'denied',
     ad_personalization: 'denied',
-    wait_for_update: 500,
   });
+
+  gtag('js', new Date());
+  gtag('config', measurementId);
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+  document.head.appendChild(script);
 </script>

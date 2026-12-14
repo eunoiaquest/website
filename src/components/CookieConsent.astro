@@ -1,5 +1,5 @@
 ---
-import { GA_MEASUREMENT_ID, CONSENT_STORAGE_KEY } from '../lib/analytics';
+import { CONSENT_STORAGE_KEY } from '../lib/analytics';
 
 interface Props {
   t: {
@@ -53,7 +53,6 @@ const { t, privacyHref } = Astro.props;
 <script
   is:inline
   define:vars={{
-    measurementId: GA_MEASUREMENT_ID,
     consentKey: CONSENT_STORAGE_KEY,
   }}
 >
@@ -84,29 +83,31 @@ const { t, privacyHref } = Astro.props;
       });
     }
 
-    function loadGoogleAnalytics() {
-      if (window.__eunoiaGaLoaded) return;
-      window.__eunoiaGaLoaded = true;
-
-      const script = document.createElement('script');
-      script.async = true;
-      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
-      document.head.appendChild(script);
-
-      window.gtag('js', new Date());
-      window.gtag('config', measurementId, { anonymize_ip: true });
+    // Remove Google Analytics cookies (_ga, _ga_<id>) when consent is withdrawn.
+    function clearAnalyticsCookies() {
+      const host = location.hostname;
+      const domains = ['', host, '.' + host, '.' + host.replace(/^www\./, '')];
+      document.cookie.split(';').forEach(function (c) {
+        const name = c.split('=')[0].trim();
+        if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+        domains.forEach(function (d) {
+          document.cookie =
+            name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+        });
+      });
     }
 
     function acceptAnalytics() {
       localStorage.setItem(consentKey, 'accepted');
       updateConsent(true);
-      loadGoogleAnalytics();
       hideBanner();
     }
 
     function rejectAnalytics() {
+      const wasAccepted = localStorage.getItem(consentKey) === 'accepted';
       localStorage.setItem(consentKey, 'rejected');
       updateConsent(false);
+      if (wasAccepted) clearAnalyticsCookies();
       hideBanner();
     }
 
@@ -120,18 +121,8 @@ const { t, privacyHref } = Astro.props;
     document.getElementById('cookie-settings-btn')?.addEventListener('click', openCookieSettings);
     window.eunoiaOpenCookieSettings = openCookieSettings;
 
+    // The stored choice is already applied in AnalyticsConsent (in <head>).
     const stored = localStorage.getItem(consentKey);
-    if (stored === 'accepted') {
-      updateConsent(true);
-      loadGoogleAnalytics();
-      return;
-    }
-
-    if (stored === 'rejected') {
-      updateConsent(false);
-      return;
-    }
-
-    showBanner();
+    if (stored !== 'accepted' && stored !== 'rejected') showBanner();
   })();
 </script>
