@@ -379,7 +379,7 @@ export const translations = {
     cookie: {
       title: 'Cookie preferences',
       message:
-        'We use optional analytics cookies to understand how visitors use our website. You can accept or reject analytics cookies. ',
+        'We use optional analytics cookies to understand how visitors use our website. You can accept or reject analytics cookies. If you reject them, we only count visits anonymously, without cookies. ',
       accept: 'Accept analytics',
       reject: 'Reject',
       privacyLink: 'Privacy Policy',
@@ -387,7 +387,7 @@ export const translations = {
     privacy: {
       title: 'Privacy Policy',
       description: 'How Eunoia Quest handles personal data on this website.',
-      lastUpdated: 'Last updated: June 22, 2026',
+      lastUpdated: 'Last updated: December 15, 2026',
       sections: [
         {
           heading: 'Controller',
@@ -395,15 +395,15 @@ export const translations = {
         },
         {
           heading: 'What data we process on this website',
-          body: 'This marketing website does not require registration. We may process technical access data (such as IP address, browser type, and pages visited) only if you consent to analytics cookies.',
+          body: 'This marketing website does not require registration. When you visit, technical access data (such as IP address, browser type, and pages visited) is processed to deliver the website and, as described below, to measure its usage with Google Analytics.',
         },
         {
           heading: 'Analytics (Google Analytics)',
-          body: 'If you accept analytics cookies, we use Google Analytics (Google Ireland Limited / Google LLC) to measure website usage. Google may process usage data using cookies or similar technologies. We load Google Analytics only after your consent. IP anonymization is enabled. Legal basis: Art. 6(1)(a) GDPR (consent). You can withdraw consent at any time via Cookie settings in the footer.',
+          body: 'We use Google Analytics (Google Ireland Limited / Google LLC) with Google Consent Mode to measure website usage. If you accept analytics cookies, Google Analytics sets cookies to recognise returning visits. Legal basis: Art. 6(1)(a) GDPR (consent). If you reject or do not respond, no analytics cookies are set or read; Google Analytics only receives cookieless signals (such as the page visited, time, browser type and consent status), which Google uses to produce aggregated, modelled statistics. Legal basis: Art. 6(1)(f) GDPR (our legitimate interest in understanding how our website is used). Google Analytics does not log or store IP addresses. Data may be transferred to Google LLC in the USA; Google is certified under the EU-U.S. Data Privacy Framework. You can change or withdraw your choice at any time via Cookie settings in the footer, and you may object to the cookieless measurement by contacting us or by using a content blocker.',
         },
         {
           heading: 'Cookies',
-          body: 'Essential cookies are not used for tracking. Analytics cookies are optional and are set only after consent. Your choice is stored locally in your browser (localStorage).',
+          body: 'Essential cookies are not used for tracking. Analytics cookies are optional and are set only after consent; if you withdraw consent, we delete them. Your choice is stored locally in your browser (localStorage).',
         },
         {
           heading: 'Your rights',
@@ -795,7 +795,7 @@ export const translations = {
     cookie: {
       title: 'Cookie-Einstellungen',
       message:
-        'Wir verwenden optionale Analyse-Cookies, um zu verstehen, wie Besucher unsere Website nutzen. Sie können Analyse-Cookies akzeptieren oder ablehnen. ',
+        'Wir verwenden optionale Analyse-Cookies, um zu verstehen, wie Besucher unsere Website nutzen. Sie können Analyse-Cookies akzeptieren oder ablehnen. Wenn Sie ablehnen, zählen wir Besuche nur anonym und ohne Cookies. ',
       accept: 'Analyse akzeptieren',
       reject: 'Ablehnen',
       privacyLink: 'Datenschutzerklärung',
@@ -803,7 +803,7 @@ export const translations = {
     privacy: {
       title: 'Datenschutzerklärung',
       description: 'Wie Eunoia Quest personenbezogene Daten auf dieser Website verarbeitet.',
-      lastUpdated: 'Stand: 22. Juni 2026',
+      lastUpdated: 'Stand: 15. Dezember 2026',
       sections: [
         {
           heading: 'Verantwortlicher',
@@ -811,15 +811,15 @@ export const translations = {
         },
         {
           heading: 'Welche Daten wir auf dieser Website verarbeiten',
-          body: 'Diese Marketing-Website erfordert keine Registrierung. Technische Zugriffsdaten (z. B. IP-Adresse, Browsertyp, besuchte Seiten) verarbeiten wir nur, wenn Sie Analyse-Cookies erlauben.',
+          body: 'Diese Marketing-Website erfordert keine Registrierung. Bei Ihrem Besuch werden technische Zugriffsdaten (z. B. IP-Adresse, Browsertyp, besuchte Seiten) verarbeitet, um die Website bereitzustellen und, wie unten beschrieben, ihre Nutzung mit Google Analytics zu messen.',
         },
         {
           heading: 'Analyse (Google Analytics)',
-          body: 'Wenn Sie Analyse-Cookies akzeptieren, nutzen wir Google Analytics (Google Ireland Limited / Google LLC), um die Website-Nutzung zu messen. Google kann Nutzungsdaten über Cookies oder ähnliche Technologien verarbeiten. Google Analytics wird erst nach Ihrer Einwilligung geladen. Die IP-Anonymisierung ist aktiviert. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung). Sie können Ihre Einwilligung jederzeit über Cookie-Einstellungen im Footer widerrufen.',
+          body: 'Wir nutzen Google Analytics (Google Ireland Limited / Google LLC) mit dem Google Consent Mode, um die Website-Nutzung zu messen. Wenn Sie Analyse-Cookies akzeptieren, setzt Google Analytics Cookies, um wiederkehrende Besuche zu erkennen. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung). Wenn Sie ablehnen oder keine Auswahl treffen, werden keine Analyse-Cookies gesetzt oder ausgelesen; Google Analytics erhält dann nur cookielose Signale (z. B. aufgerufene Seite, Zeitpunkt, Browsertyp und Einwilligungsstatus), aus denen Google zusammengefasste, modellierte Statistiken erstellt. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse, die Nutzung unserer Website zu verstehen). Google Analytics protokolliert oder speichert keine IP-Adressen. Daten können an Google LLC in den USA übermittelt werden; Google ist unter dem EU-U.S. Data Privacy Framework zertifiziert. Sie können Ihre Auswahl jederzeit über Cookie-Einstellungen im Footer ändern oder widerrufen und der cookielosen Messung widersprechen, indem Sie uns kontaktieren oder einen Inhaltsblocker verwenden.',
         },
         {
           heading: 'Cookies',
-          body: 'Es werden keine essenziellen Tracking-Cookies gesetzt. Analyse-Cookies sind optional und werden nur nach Einwilligung gesetzt. Ihre Auswahl wird lokal im Browser (localStorage) gespeichert.',
+          body: 'Es werden keine essenziellen Tracking-Cookies gesetzt. Analyse-Cookies sind optional und werden nur nach Einwilligung gesetzt; widerrufen Sie Ihre Einwilligung, löschen wir sie. Ihre Auswahl wird lokal im Browser (localStorage) gespeichert.',
         },
         {
           heading: 'Ihre Rechte',
