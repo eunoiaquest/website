@@ -197,31 +197,31 @@ export const translations = {
     taktiks: {
       privacy: {
         meta: {
-          title: 'Taktik Privacy Policy — eunoia Quest',
-          description: 'How the Taktik app handles information: no accounts, progress stays on your device, and only what you choose to send leaves it.',
+          title: 'QueStick Privacy Policy — eunoia Quest',
+          description: 'How the QueStick app handles information: no accounts, progress stays on your device, and only what you choose to send leaves it.',
         },
         title: 'Privacy Policy',
-        effective: 'Effective 6 November 2026',
+        effective: 'Effective 16 December 2026',
         sections: [
           {
             heading: 'Overview',
-            body: 'Taktik is an educational game about emotion regulation. We designed it to play entirely on your device. This policy explains what the app does and does not do with information. It applies to the Taktik app provided by Eunoia Quest.',
+            body: 'QueStick is an educational game about emotion regulation. We designed it to play entirely on your device. This policy explains what the app does and does not do with information. It applies to the QueStick app provided by Eunoia Quest.',
           },
           {
             heading: 'Information we collect',
-            body: 'Taktik has no accounts, no sign-in, and does not require your name, email, or any other personal details. We do not collect advertising identifiers, and we do not track your activity across other apps or websites. What leaves your device is described below.',
+            body: 'QueStick has no accounts, no sign-in, and does not require your name, email, or any other personal details. We do not collect advertising identifiers, and we do not track your activity across other apps or websites. What leaves your device is described below.',
           },
           {
             heading: 'Reporting a concern',
-            body: 'If you use “Report a concern” in a scenario, we receive the category you pick, anything you write, which scenario and screen you were on, and the app language, app version, device locale and iOS version. Reports are stored on a server in the EU and used only to fix and improve the content. Please don’t include personal details in your note.',
+            body: 'If you use “Report a concern” in a scenario, we receive the category you pick, anything you write, which scenario and screen you were on, and the app language, app version, device locale and operating system version. Reports are stored on a server in the EU and used only to fix and improve the content. Please don’t include personal details in your note.',
           },
           {
             heading: 'Usage data',
-            body: 'If you allow it, on first launch or later in Settings, the app sends which scenarios and screens you reach, how long screens take, and your app language, device locale, iOS and app version, together with a random ID created for this installation. It never sends which options you pick. While you share usage data, the same ID is attached to concern reports and survey answers. Survey answers, including your age range if you give it, are sent when you submit them, whether or not you share usage data. All of it is stored on a server in the EU, used only to evaluate and improve Taktik, and deleted once we no longer need it for that. To stop sharing, turn off “Share usage data” in Settings, which also removes the random ID from your device. To have your data deleted, first send us a request through “Report a concern” in any scenario while sharing is still on: it carries the random ID, so we can find your data.',
+            body: 'To see where people get stuck and improve QueStick, the app sends anonymous usage data: how you move through scenarios and screens, how long they take, and the app language, device locale, operating system version and app version. It never sends which options you pick. The events of one session share a random ID. A new one is created each time you open the app or return to it, and it is not made from anything about you or your device, so we do not link sessions to each other, to you or to your device. As with any internet connection, the server sees your IP address when data is sent; we do not store it with the usage data. We rely on our legitimate interest in improving the app (Art. 6(1)(f) GDPR). You can object at any time by turning off “Share usage data” in Settings. Survey answers, including your age range if you give it, are sent only when you submit them, without an ID. Everything is stored on a server in the EU, used only to evaluate and improve QueStick, and deleted once we no longer need it. Because nothing identifies you, we cannot find one person’s entries to delete them later.',
           },
           {
             heading: 'Your progress',
-            body: 'The app remembers which scenarios you have played so it can show your progress on the map. This record is stored locally on your device, and Taktik does not require a network connection to play.',
+            body: 'The app remembers which scenarios you have played so it can show your progress on the map. This record is stored locally on your device, and QueStick does not require a network connection to play.',
           },
           {
             heading: 'Narration',
@@ -229,7 +229,7 @@ export const translations = {
           },
           {
             heading: 'Children and educational use',
-            body: 'Taktik is a learning tool suitable for a general audience. We do not knowingly collect personal information from children.',
+            body: 'QueStick is a learning tool suitable for a general audience. We do not knowingly collect personal information from children.',
           },
           {
             heading: 'Your choices and data retention',
@@ -245,7 +245,7 @@ export const translations = {
             email: 'contact@eunoiaquest.com',
           },
         ],
-        disclaimer: 'Taktik is an educational game about emotion regulation; not therapy or medical advice.',
+        disclaimer: 'QueStick is an educational game about emotion regulation; not therapy or medical advice.',
       },
       meta: {
         title: 'Taktiks — The skill no one teaches us',
@@ -613,31 +613,31 @@ export const translations = {
     taktiks: {
       privacy: {
         meta: {
-          title: 'Taktik Datenschutzerklärung — eunoia Quest',
-          description: 'Wie die Taktik-App mit Informationen umgeht: keine Konten, dein Fortschritt bleibt auf deinem Gerät, und nur was du selbst sendest, verlässt es.',
+          title: 'QueStick Datenschutzerklärung — eunoia Quest',
+          description: 'Wie die QueStick-App mit Informationen umgeht: keine Konten, dein Fortschritt bleibt auf deinem Gerät, und nur was du selbst sendest, verlässt es.',
         },
         title: 'Datenschutzerklärung',
-        effective: 'Gültig ab 6. November 2026',
+        effective: 'Gültig ab 16. Dezember 2026',
         sections: [
           {
             heading: 'Überblick',
-            body: 'Taktik ist ein Lernspiel über Emotionsregulation. Wir haben es so gestaltet, dass es vollständig auf deinem Gerät gespielt wird. Diese Erklärung beschreibt, was die App mit Informationen tut und was nicht. Sie gilt für die Taktik-App, bereitgestellt von Eunoia Quest.',
+            body: 'QueStick ist ein Lernspiel über Emotionsregulation. Wir haben es so gestaltet, dass es vollständig auf deinem Gerät gespielt wird. Diese Erklärung beschreibt, was die App mit Informationen tut und was nicht. Sie gilt für die QueStick-App, bereitgestellt von Eunoia Quest.',
           },
           {
             heading: 'Informationen, die wir erfassen',
-            body: 'Taktik hat keine Konten, keine Anmeldung und verlangt weder deinen Namen, deine E-Mail-Adresse noch andere persönliche Angaben. Wir erfassen keine Werbekennungen und verfolgen deine Aktivität nicht über andere Apps oder Websites hinweg. Was dein Gerät verlässt, steht weiter unten.',
+            body: 'QueStick hat keine Konten, keine Anmeldung und verlangt weder deinen Namen, deine E-Mail-Adresse noch andere persönliche Angaben. Wir erfassen keine Werbekennungen und verfolgen deine Aktivität nicht über andere Apps oder Websites hinweg. Was dein Gerät verlässt, steht weiter unten.',
           },
           {
             heading: 'Bedenken melden',
-            body: 'Wenn du in einem Szenario „Bedenken melden“ nutzt, erhalten wir die gewählte Kategorie, was du schreibst, in welchem Szenario und auf welchem Bildschirm du warst, sowie App-Sprache, App-Version, Gerätesprache/-region und iOS-Version. Meldungen werden auf einem Server in der EU gespeichert und nur genutzt, um die Inhalte zu korrigieren und zu verbessern. Bitte gib in deiner Nachricht keine persönlichen Daten an.',
+            body: 'Wenn du in einem Szenario „Bedenken melden“ nutzt, erhalten wir die gewählte Kategorie, was du schreibst, in welchem Szenario und auf welchem Bildschirm du warst, sowie App-Sprache, App-Version, Gerätesprache/-region und Betriebssystemversion. Meldungen werden auf einem Server in der EU gespeichert und nur genutzt, um die Inhalte zu korrigieren und zu verbessern. Bitte gib in deiner Nachricht keine persönlichen Daten an.',
           },
           {
             heading: 'Nutzungsdaten',
-            body: 'Wenn du es erlaubst, beim ersten Start oder später in den Einstellungen, sendet die App, welche Szenarien und Bildschirme du erreichst, wie lange Bildschirme dauern, sowie App-Sprache, Gerätesprache/-region, iOS- und App-Version, zusammen mit einer zufälligen ID, die für diese Installation erstellt wurde. Sie sendet nie, welche Optionen du wählst. Solange du Nutzungsdaten teilst, wird dieselbe ID an Meldungen und Umfrageantworten angehängt. Antworten auf Umfragen, auch deine Altersgruppe, falls du sie angibst, werden gesendet, wenn du sie abschickst, unabhängig davon, ob du Nutzungsdaten teilst. Alles wird auf einem Server in der EU gespeichert, nur zur Auswertung und Verbesserung von Taktik genutzt und gelöscht, sobald wir es dafür nicht mehr brauchen. Um das Teilen zu beenden, schalte „Nutzungsdaten teilen“ in den Einstellungen aus; dadurch wird auch die zufällige ID von deinem Gerät entfernt. Wenn wir deine Daten löschen sollen, schick uns vorher, solange das Teilen noch eingeschaltet ist, eine Anfrage über „Bedenken melden“ in einem Szenario: Sie enthält die zufällige ID, damit wir deine Daten finden.',
+            body: 'Um zu sehen, wo es hakt, und QueStick zu verbessern, sendet die App anonyme Nutzungsdaten: wie du dich durch Szenarien und Bildschirme bewegst, wie lange sie dauern, sowie App-Sprache, Gerätesprache/-region, Betriebssystem- und App-Version. Sie sendet nie, welche Optionen du wählst. Die Ereignisse einer Sitzung haben eine gemeinsame zufällige ID. Sie wird jedes Mal neu erstellt, wenn du die App öffnest oder zu ihr zurückkehrst, und nicht aus Angaben über dich oder dein Gerät gebildet. Deshalb verknüpfen wir Sitzungen weder miteinander noch mit dir oder deinem Gerät. Wie bei jeder Internetverbindung sieht der Server beim Senden deine IP-Adresse; wir speichern sie nicht zusammen mit den Nutzungsdaten. Rechtsgrundlage ist unser berechtigtes Interesse an der Verbesserung der App (Art. 6 Abs. 1 lit. f DSGVO). Du kannst jederzeit widersprechen, indem du „Nutzungsdaten teilen“ in den Einstellungen ausschaltest. Antworten auf Umfragen, auch deine Altersgruppe, falls du sie angibst, werden nur gesendet, wenn du sie abschickst, und ohne ID. Alles wird auf einem Server in der EU gespeichert, nur zur Auswertung und Verbesserung von QueStick genutzt und gelöscht, sobald wir es nicht mehr brauchen. Weil dich nichts davon identifiziert, können wir die Einträge einer einzelnen Person später nicht finden, um sie zu löschen.',
           },
           {
             heading: 'Dein Fortschritt',
-            body: 'Die App merkt sich, welche Szenarien du gespielt hast, um deinen Fortschritt auf der Karte anzuzeigen. Diese Aufzeichnung wird lokal auf deinem Gerät gespeichert, und Taktik benötigt zum Spielen keine Internetverbindung.',
+            body: 'Die App merkt sich, welche Szenarien du gespielt hast, um deinen Fortschritt auf der Karte anzuzeigen. Diese Aufzeichnung wird lokal auf deinem Gerät gespeichert, und QueStick benötigt zum Spielen keine Internetverbindung.',
           },
           {
             heading: 'Erzählung',
@@ -645,7 +645,7 @@ export const translations = {
           },
           {
             heading: 'Kinder und Bildungseinsatz',
-            body: 'Taktik ist ein Lernwerkzeug, das für ein allgemeines Publikum geeignet ist. Wir erheben wissentlich keine personenbezogenen Daten von Kindern.',
+            body: 'QueStick ist ein Lernwerkzeug, das für ein allgemeines Publikum geeignet ist. Wir erheben wissentlich keine personenbezogenen Daten von Kindern.',
           },
           {
             heading: 'Deine Wahlmöglichkeiten und Datenspeicherung',
@@ -661,7 +661,7 @@ export const translations = {
             email: 'contact@eunoiaquest.com',
           },
         ],
-        disclaimer: 'Taktik ist ein Lernspiel über Emotionsregulation — keine Therapie und keine medizinische Beratung.',
+        disclaimer: 'QueStick ist ein Lernspiel über Emotionsregulation — keine Therapie und keine medizinische Beratung.',
       },
       meta: {
         title: 'Taktiks — Die Fähigkeit, die uns niemand lehrt',
