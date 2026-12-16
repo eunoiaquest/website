@@ -198,7 +198,7 @@ export const translations = {
       privacy: {
         meta: {
           title: 'QueStick Privacy Policy — eunoia Quest',
-          description: 'How the QueStick app handles information: no accounts, progress stays on your device, and only what you choose to send leaves it.',
+          description: 'How the QueStick app handles information: no accounts, and progress stays on your device.',
         },
         title: 'Privacy Policy',
         effective: 'Effective 16 December 2026',
@@ -614,7 +614,7 @@ export const translations = {
       privacy: {
         meta: {
           title: 'QueStick Datenschutzerklärung — eunoia Quest',
-          description: 'Wie die QueStick-App mit Informationen umgeht: keine Konten, dein Fortschritt bleibt auf deinem Gerät, und nur was du selbst sendest, verlässt es.',
+          description: 'Wie die QueStick-App mit Informationen umgeht: keine Konten, und dein Fortschritt bleibt auf deinem Gerät.',
         },
         title: 'Datenschutzerklärung',
         effective: 'Gültig ab 16. Dezember 2026',
